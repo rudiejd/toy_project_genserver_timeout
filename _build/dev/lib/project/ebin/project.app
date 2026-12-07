@@ -1,0 +1,1 @@
+{application,project,[{modules,['Elixir.Project','Elixir.Server']},{optional_applications,[]},{applications,[kernel,stdlib,elixir,logger]},{description,"project"},{registered,[]},{vsn,"0.1.0"}]}.
